@@ -128,7 +128,7 @@ const STAFF = [
   { name: "Dr. Sara Al-Otaibi", role: "Doctor", dept: "Cardiology", shift: "Day" },
   { name: "Noor Abdullah", role: "Nurse", dept: "Emergency", shift: "Night" },
   { name: "Mona Fathy", role: "Receptionist", dept: "Front Desk", shift: "Day" },
-  { name: "Hatem Saad", role: "Administrator", dept: "Operations", shift: "Day" },
+  { name: "sayed salam", role: "Administrator", dept: "Operations", shift: "Day" },
   { name: "Tarek Adel", role: "Accountant", dept: "Finance", shift: "Day" },
 ];
 
@@ -249,9 +249,9 @@ export default function Medix() {
             </div>
             <div className={`flex items-center gap-2 ps-2 ms-1 border-s ${t.line}`}>
               <div className="w-9 h-9 rounded-full grid place-items-center text-white text-xs font-semibold"
-                style={{ background: BRAND.blue }}>HS</div>
+                style={{ background: BRAND.blue }}>sS</div>
               <div className="hidden sm:block leading-tight">
-                <div className="text-sm font-semibold">Hatem Saad</div>
+                <div className="text-sm font-semibold">Sayed Salam</div>
                 <div className={`text-xs ${t.sub}`}>{ar ? "مدير عام" : "Super Admin"}</div>
               </div>
             </div>
